@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>钱包充值 · BLXQ计划</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="sidebar-logo-icon"><svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="url(#sg4)"/><text x="24" y="33" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="20" font-weight="900" fill="white">BL</text><defs><linearGradient id="sg4" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#EC4899"/></linearGradient></defs></svg></div>
+        <div class="sidebar-logo-text"><span class="sidebar-brand">暴力校区</span><span class="sidebar-brand-en">BLXQ 计划</span></div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-section-title">主要功能</div>
+        <a href="dashboard.html" class="nav-item" onclick="navigateTo(event,'dashboard.html')"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/></svg>仪表板</a>
+        <a href="services.html" class="nav-item" onclick="navigateTo(event,'services.html')"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v10a2 2 0 01-2 2H3a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm-1 9a1 1 0 100 2h10a1 1 0 100-2H4z"/></svg>下单服务<span class="nav-badge">NEW</span></a>
+        <a href="orders.html" class="nav-item" onclick="navigateTo(event,'orders.html')"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"/></svg>我的订单</a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-title">账户</div>
+        <a href="wallet.html" class="nav-item active"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>钱包充值</a>
+        <a href="#" class="nav-item"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z"/></svg>账户设置</a>
+        <a href="index.html" class="nav-item"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm10.293 9.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L14.586 9H7a1 1 0 100 2h7.586l-1.293 1.293z"/></svg>退出登录</a>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">小明</div>
+        <div class="user-info"><div class="user-name">xiaoMing</div><div class="user-role">专业会员</div></div>
+        <svg class="user-menu-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-content">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-btn" onclick="toggleSidebar()"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"/></svg></button>
+        <h1 class="page-title">钱包充值</h1>
+      </div>
+      <div class="topbar-right">
+        <div class="balance-chip">
+          <svg class="balance-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>
+          <span class="balance-amount">¥ 1,240.00</span>
+        </div>
+        <button class="topbar-btn" style="position:relative;"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"/></svg><span class="notif-dot"></span></button>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <div class="cards-grid">
+
+        <!-- Recharge Panel -->
+        <div class="card">
+          <div class="card-header"><span class="card-title">账户充值</span></div>
+          <div class="card-body">
+
+            <!-- 余额显示 -->
+            <div style="background:linear-gradient(135deg,rgba(124,58,237,0.12),rgba(236,72,153,0.12));border:1px solid rgba(124,58,237,0.2);border-radius:var(--radius-lg);padding:24px;text-align:center;margin-bottom:24px;">
+              <div style="font-size:13px;color:var(--text-muted);margin-bottom:8px;">当前可用余额</div>
+              <div style="font-size:44px;font-weight:900;background:linear-gradient(135deg,#9F67F5,#EC4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;">¥ 1,240.00</div>
+              <div style="margin-top:12px;font-size:12px;color:var(--text-muted);">本月已消费 ¥386 · 累计充值 ¥5,200</div>
+            </div>
+
+            <!-- 充值金额 -->
+            <div style="margin-bottom:20px;">
+              <div style="font-size:13px;font-weight:700;color:var(--text-secondary);margin-bottom:12px;">选择充值金额</div>
+              <div class="recharge-grid" id="rechargeGrid">
+                <div class="recharge-btn" onclick="selectRecharge(this,50)">
+                  <div class="recharge-amount">¥ 50</div>
+                  <div class="recharge-label">入门体验</div>
+                </div>
+                <div class="recharge-btn" onclick="selectRecharge(this,100)">
+                  <div class="recharge-amount">¥ 100</div>
+                  <div class="recharge-label">基础套餐</div>
+                </div>
+                <div class="recharge-btn selected" onclick="selectRecharge(this,200)">
+                  <div class="recharge-amount">¥ 200</div>
+                  <div class="recharge-label">常用首选</div>
+                  <div class="recharge-tag">▲ 热门</div>
+                </div>
+                <div class="recharge-btn" onclick="selectRecharge(this,500)">
+                  <div class="recharge-amount">¥ 500</div>
+                  <div class="recharge-label">专业推荐</div>
+                  <div class="recharge-tag">赠 ¥25</div>
+                </div>
+                <div class="recharge-btn" onclick="selectRecharge(this,1000)">
+                  <div class="recharge-amount">¥ 1,000</div>
+                  <div class="recharge-label">团队首选</div>
+                  <div class="recharge-tag">赠 ¥80</div>
+                </div>
+                <div class="recharge-btn" onclick="selectRecharge(this,2000)">
+                  <div class="recharge-amount">¥ 2,000</div>
+                  <div class="recharge-label">企业专属</div>
+                  <div class="recharge-tag">赠 ¥200</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 自定义金额 -->
+            <div style="margin-bottom:20px;">
+              <div style="font-size:13px;font-weight:700;color:var(--text-secondary);margin-bottom:10px;">或自定义金额</div>
+              <div class="input-wrap">
+                <svg class="input-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z"/><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z"/></svg>
+                <input type="number" class="form-input" placeholder="输入充值金额（最低 ¥10）" id="customAmount" min="10">
+              </div>
+            </div>
+
+            <!-- 支付方式 -->
+            <div style="margin-bottom:24px;">
+              <div style="font-size:13px;font-weight:700;color:var(--text-secondary);margin-bottom:12px;">选择支付方式</div>
+              <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+                <label class="pay-method selected" for="pm1">
+                  <input type="radio" name="payMethod" id="pm1" value="wechat" checked style="display:none;">
+                  <div style="font-size:22px;margin-bottom:4px;">💚</div>
+                  <div style="font-size:12px;font-weight:600;">微信支付</div>
+                </label>
+                <label class="pay-method" for="pm2">
+                  <input type="radio" name="payMethod" id="pm2" value="alipay" style="display:none;">
+                  <div style="font-size:22px;margin-bottom:4px;">💙</div>
+                  <div style="font-size:12px;font-weight:600;">支付宝</div>
+                </label>
+                <label class="pay-method" for="pm3">
+                  <input type="radio" name="payMethod" id="pm3" value="bank" style="display:none;">
+                  <div style="font-size:22px;margin-bottom:4px;">🏦</div>
+                  <div style="font-size:12px;font-weight:600;">银行转账</div>
+                </label>
+              </div>
+            </div>
+
+            <button class="btn-primary btn-full" onclick="submitRecharge()" id="rechargeBtn">
+              <svg style="width:18px;height:18px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"/></svg>
+              立即充值 ¥200
+            </button>
+          </div>
+        </div>
+
+        <!-- Transaction History -->
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <!-- Account Stats -->
+          <div class="card">
+            <div class="card-header"><span class="card-title">账户统计</span></div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);">
+                  <span style="font-size:13px;color:var(--text-muted);">累计充值</span>
+                  <span style="font-size:15px;font-weight:700;color:var(--green);">¥ 5,200</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);">
+                  <span style="font-size:13px;color:var(--text-muted);">累计消费</span>
+                  <span style="font-size:15px;font-weight:700;color:var(--red);">¥ 3,960</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;">
+                  <span style="font-size:13px;color:var(--text-muted);">可用余额</span>
+                  <span style="font-size:15px;font-weight:700;color:var(--purple-light);">¥ 1,240</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Transactions -->
+          <div class="card" style="flex:1;">
+            <div class="card-header"><span class="card-title">近期流水</span></div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:1px;">
+                <div class="tx-row" style="padding:12px 0;border-bottom:1px solid var(--border);">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <div>
+                      <div style="font-size:13px;font-weight:600;color:var(--text-primary);">充值到账</div>
+                      <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">2026/04/14 10:22 · 微信支付</div>
+                    </div>
+                    <span style="font-size:15px;font-weight:700;color:var(--green);">+¥500</span>
+                  </div>
+                </div>
+                <div class="tx-row" style="padding:12px 0;border-bottom:1px solid var(--border);">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <div>
+                      <div style="font-size:13px;font-weight:600;color:var(--text-primary);">订单消费 #BL-2026041</div>
+                      <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">2026/04/15 22:31 · Instagram增粉</div>
+                    </div>
+                    <span style="font-size:15px;font-weight:700;color:var(--red);">-¥259</span>
+                  </div>
+                </div>
+                <div class="tx-row" style="padding:12px 0;border-bottom:1px solid var(--border);">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <div>
+                      <div style="font-size:13px;font-weight:600;color:var(--text-primary);">订单消费 #BL-2026040</div>
+                      <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">2026/04/15 18:05 · YouTube观看量</div>
+                    </div>
+                    <span style="font-size:15px;font-weight:700;color:var(--red);">-¥459</span>
+                  </div>
+                </div>
+                <div class="tx-row" style="padding:12px 0;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;">
+                    <div>
+                      <div style="font-size:13px;font-weight:600;color:var(--text-primary);">充值到账</div>
+                      <div style="font-size:11px;color:var(--text-muted);margin-top:2px;">2026/04/10 09:15 · 支付宝</div>
+                    </div>
+                    <span style="font-size:15px;font-weight:700;color:var(--green);">+¥1000</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <style>
+    .pay-method {
+      padding:14px 8px;
+      background:rgba(255,255,255,0.03);
+      border:1px solid var(--border);
+      border-radius:var(--radius-md);
+      text-align:center;
+      cursor:pointer;
+      transition:all 0.2s;
+      display:block;
+      color:var(--text-secondary);
+    }
+    .pay-method:hover { border-color:var(--border-active); background:rgba(124,58,237,0.05); }
+    .pay-method.selected { border-color:var(--purple); background:rgba(124,58,237,0.1); color:var(--purple-light); }
+  </style>
+
+  <script src="assets/js/dashboard.js"></script>
+  <script>
+    let selectedAmount = 200;
+    function selectRecharge(btn, amount) {
+      document.querySelectorAll('.recharge-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      selectedAmount = amount;
+      document.getElementById('rechargeBtn').innerHTML = `
+        <svg style="width:18px;height:18px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"/></svg>
+        立即充值 ¥${amount}
+      `;
+    }
+    document.querySelectorAll('.pay-method').forEach(m => {
+      m.addEventListener('click', function() {
+        document.querySelectorAll('.pay-method').forEach(x => x.classList.remove('selected'));
+        this.classList.add('selected');
+      });
+    });
+    function submitRecharge() {
+      const btn = document.getElementById('rechargeBtn');
+      btn.innerHTML = '<svg style="width:18px;height:18px;animation:spin 1s linear infinite;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z"/></svg>处理中...';
+      btn.style.opacity = '0.7';
+      btn.style.pointerEvents = 'none';
+      setTimeout(() => {
+        btn.innerHTML = '<svg style="width:18px;height:18px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>充值成功！';
+        btn.style.opacity = '1';
+        btn.style.background = 'linear-gradient(135deg,#10B981,#059669)';
+        setTimeout(() => {
+          btn.innerHTML = `<svg style="width:18px;height:18px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"/></svg>立即充值 ¥${selectedAmount}`;
+          btn.style.background = '';
+          btn.style.pointerEvents = 'auto';
+        }, 2000);
+      }, 1800);
+    }
+  </script>
+</body>
+</html>

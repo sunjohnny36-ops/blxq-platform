@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>仪表板 · BLXQ计划</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+
+  <!-- ======== SIDEBAR ======== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="sidebar-logo-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="12" fill="url(#sg1)"/>
+            <text x="24" y="33" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="20" font-weight="900" fill="white">BL</text>
+            <defs>
+              <linearGradient id="sg1" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#EC4899"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="sidebar-logo-text">
+          <span class="sidebar-brand">暴力校区</span>
+          <span class="sidebar-brand-en">BLXQ 计划</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-section-title">主要功能</div>
+        <a href="dashboard.html" class="nav-item active" onclick="navigateTo(event, 'dashboard.html')">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/></svg>
+          仪表板
+        </a>
+        <a href="services.html" class="nav-item" onclick="navigateTo(event, 'services.html')">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v10a2 2 0 01-2 2H3a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm-1 9a1 1 0 100 2h10a1 1 0 100-2H4z"/></svg>
+          下单服务
+          <span class="nav-badge">NEW</span>
+        </a>
+        <a href="orders.html" class="nav-item" onclick="navigateTo(event, 'orders.html')">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"/></svg>
+          我的订单
+        </a>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">账户</div>
+        <a href="wallet.html" class="nav-item" onclick="navigateTo(event, 'wallet.html')">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>
+          钱包充值
+        </a>
+        <a href="#" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z"/></svg>
+          账户设置
+        </a>
+        <a href="index.html" class="nav-item">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm10.293 9.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L14.586 9H7a1 1 0 100 2h7.586l-1.293 1.293z"/></svg>
+          退出登录
+        </a>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">小明</div>
+        <div class="user-info">
+          <div class="user-name">xiaoMing</div>
+          <div class="user-role">专业会员</div>
+        </div>
+        <svg class="user-menu-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ======== MAIN CONTENT ======== -->
+  <div class="main-content">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-btn" onclick="toggleSidebar()">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"/></svg>
+        </button>
+        <h1 class="page-title">仪表板</h1>
+      </div>
+      <div class="topbar-right">
+        <div class="balance-chip" onclick="window.location.href='wallet.html'">
+          <svg class="balance-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>
+          <span class="balance-amount">¥ 1,240.00</span>
+        </div>
+        <button class="topbar-btn" style="position:relative;">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"/></svg>
+          <span class="notif-dot"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="page-content">
+
+      <!-- Announcement -->
+      <div class="announcement">
+        <div class="announcement-icon">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 3a1 1 0 00-1.447-.894L8.763 6H5a3 3 0 000 6h.28l1.771 5.316A1 1 0 008 18h1a1 1 0 001-1v-4.382l6.553 3.276A1 1 0 0018 15V3z"/></svg>
+        </div>
+        <div class="announcement-content">
+          <strong>BLXQ计划</strong> 系统已全面升级！现已支持 <strong>抖音、小红书</strong> 等平台的增长服务，全自动24H运作，无需授权密码，安全可靠。
+          <a href="services.html" style="color:#EC4899;margin-left:8px;font-weight:600;">立即体验 →</a>
+        </div>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-card-icon purple">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"/></svg>
+          </div>
+          <div class="stat-card-num">48</div>
+          <div class="stat-card-label">累计订单</div>
+          <div class="stat-card-change up">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 9.707a1 1 0 010-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 01-1.414 1.414L11 7.414V15a1 1 0 11-2 0V7.414L6.707 9.707a1 1 0 01-1.414 0z"/></svg>
+            本月 +12 单
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon pink">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12 7a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0V8.414l-4.293 4.293a1 1 0 01-1.414 0L8 10.414l-4.293 4.293a1 1 0 01-1.414-1.414l5-5a1 1 0 011.414 0L11 10.586 14.586 7H12z"/></svg>
+          </div>
+          <div class="stat-card-num">25.8万</div>
+          <div class="stat-card-label">累计增粉</div>
+          <div class="stat-card-change up">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 9.707a1 1 0 010-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 01-1.414 1.414L11 7.414V15a1 1 0 11-2 0V7.414L6.707 9.707a1 1 0 01-1.414 0z"/></svg>
+            本月 +3.2万
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon cyan">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>
+          </div>
+          <div class="stat-card-num">¥1,240</div>
+          <div class="stat-card-label">账户余额</div>
+          <div class="stat-card-change up">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 9.707a1 1 0 010-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 01-1.414 1.414L11 7.414V15a1 1 0 11-2 0V7.414L6.707 9.707a1 1 0 01-1.414 0z"/></svg>
+            上次充值 ¥500
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon green">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+          </div>
+          <div class="stat-card-num">45</div>
+          <div class="stat-card-label">完成订单</div>
+          <div class="stat-card-change up">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 9.707a1 1 0 010-1.414l4-4a1 1 0 011.414 0l4 4a1 1 0 01-1.414 1.414L11 7.414V15a1 1 0 11-2 0V7.414L6.707 9.707a1 1 0 01-1.414 0z"/></svg>
+            完成率 93.7%
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Grid -->
+      <div class="cards-grid">
+        <!-- Recent Orders -->
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title">最近订单</span>
+            <a href="orders.html" class="section-link" onclick="navigateTo(event,'orders.html')">查看全部 →</a>
+          </div>
+          <div class="card-body" style="padding-top:16px;">
+            <table class="order-table">
+              <thead>
+                <tr>
+                  <th>订单号</th>
+                  <th>平台</th>
+                  <th>服务</th>
+                  <th>数量</th>
+                  <th>进度</th>
+                  <th>状态</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="order-id">#BL-2026041</span></td>
+                  <td><span class="platform-tag" style="background:rgba(214,0,64,0.12);color:#D60040;">📸 Instagram</span></td>
+                  <td>增加粉丝</td>
+                  <td>5,000</td>
+                  <td>
+                    <div class="progress-wrap">
+                      <div style="font-size:10px;color:#94A3B8;margin-bottom:3px;">100%</div>
+                      <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
+                    </div>
+                  </td>
+                  <td><span class="status-badge success"><span class="status-dot"></span>已完成</span></td>
+                </tr>
+                <tr>
+                  <td><span class="order-id">#BL-2026040</span></td>
+                  <td><span class="platform-tag" style="background:rgba(255,0,0,0.12);color:#FF0000;">▶ YouTube</span></td>
+                  <td>增加观看</td>
+                  <td>10,000</td>
+                  <td>
+                    <div class="progress-wrap">
+                      <div style="font-size:10px;color:#94A3B8;margin-bottom:3px;">68%</div>
+                      <div class="progress-track"><div class="progress-fill" style="width:68%"></div></div>
+                    </div>
+                  </td>
+                  <td><span class="status-badge running"><span class="status-dot"></span>进行中</span></td>
+                </tr>
+                <tr>
+                  <td><span class="order-id">#BL-2026039</span></td>
+                  <td><span class="platform-tag" style="background:rgba(0,161,255,0.12);color:#00A1FF;">𝕏 微博</span></td>
+                  <td>增加转发</td>
+                  <td>2,000</td>
+                  <td>
+                    <div class="progress-wrap">
+                      <div style="font-size:10px;color:#94A3B8;margin-bottom:3px;">30%</div>
+                      <div class="progress-track"><div class="progress-fill" style="width:30%"></div></div>
+                    </div>
+                  </td>
+                  <td><span class="status-badge pending"><span class="status-dot"></span>排队中</span></td>
+                </tr>
+                <tr>
+                  <td><span class="order-id">#BL-2026038</span></td>
+                  <td><span class="platform-tag" style="background:rgba(0,0,0,0.2);color:#E0E0E0;">♪ 抖音</span></td>
+                  <td>增加点赞</td>
+                  <td>20,000</td>
+                  <td>
+                    <div class="progress-wrap">
+                      <div style="font-size:10px;color:#94A3B8;margin-bottom:3px;">100%</div>
+                      <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
+                    </div>
+                  </td>
+                  <td><span class="status-badge success"><span class="status-dot"></span>已完成</span></td>
+                </tr>
+                <tr>
+                  <td><span class="order-id">#BL-2026037</span></td>
+                  <td><span class="platform-tag" style="background:rgba(255,69,0,0.12);color:#FF4500;">🌹 小红书</span></td>
+                  <td>增加收藏</td>
+                  <td>3,000</td>
+                  <td>
+                    <div class="progress-wrap">
+                      <div style="font-size:10px;color:#94A3B8;margin-bottom:3px;">100%</div>
+                      <div class="progress-track"><div class="progress-fill" style="width:100%"></div></div>
+                    </div>
+                  </td>
+                  <td><span class="status-badge success"><span class="status-dot"></span>已完成</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <!-- Quick Order -->
+          <div class="card">
+            <div class="card-header">
+              <span class="card-title">快速下单</span>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <a href="services.html" class="btn-primary" onclick="navigateTo(event,'services.html')" style="justify-content:center;">
+                  <svg style="width:18px;height:18px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"/></svg>
+                  创建新订单
+                </a>
+                <div class="platform-grid" style="grid-template-columns:repeat(3,1fr);">
+                  <div class="platform-card" onclick="goToService('instagram')">
+                    <div class="platform-icon" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);">📸</div>
+                    <div class="platform-name">Instagram</div>
+                  </div>
+                  <div class="platform-card" onclick="goToService('youtube')">
+                    <div class="platform-icon" style="background:#FF0000;">▶</div>
+                    <div class="platform-name">YouTube</div>
+                  </div>
+                  <div class="platform-card" onclick="goToService('tiktok')">
+                    <div class="platform-icon" style="background:#000;">♪</div>
+                    <div class="platform-name">抖音</div>
+                  </div>
+                  <div class="platform-card" onclick="goToService('weibo')">
+                    <div class="platform-icon" style="background:rgba(255,140,0,0.2);">微</div>
+                    <div class="platform-name">微博</div>
+                  </div>
+                  <div class="platform-card" onclick="goToService('xiaohongshu')">
+                    <div class="platform-icon" style="background:rgba(255,69,0,0.2);">🌹</div>
+                    <div class="platform-name">小红书</div>
+                  </div>
+                  <div class="platform-card" onclick="goToService('bilibili')">
+                    <div class="platform-icon" style="background:rgba(0,161,214,0.2);">B</div>
+                    <div class="platform-name">Bilibili</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Wallet Summary -->
+          <div class="card">
+            <div class="card-header">
+              <span class="card-title">钱包概览</span>
+              <a href="wallet.html" class="section-link" onclick="navigateTo(event,'wallet.html')">充值 →</a>
+            </div>
+            <div class="card-body">
+              <div style="text-align:center;padding:8px 0 16px;">
+                <div style="font-size:13px;color:var(--text-muted);margin-bottom:6px;">可用余额</div>
+                <div style="font-size:36px;font-weight:900;background:linear-gradient(135deg,#9F67F5,#EC4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">¥ 1,240.00</div>
+              </div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;">
+                <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center;">
+                  <div style="font-size:12px;color:var(--text-muted);">本月消费</div>
+                  <div style="font-size:16px;font-weight:700;color:#EF4444;margin-top:4px;">¥ 386</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:10px;padding:12px;text-align:center;">
+                  <div style="font-size:12px;color:var(--text-muted);">本月充值</div>
+                  <div style="font-size:16px;font-weight:700;color:#10B981;margin-top:4px;">¥ 500</div>
+                </div>
+              </div>
+              <a href="wallet.html" onclick="navigateTo(event,'wallet.html')" class="btn-primary" style="display:flex;justify-content:center;">
+                <svg style="width:16px;height:16px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z"/></svg>
+                立即充值
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

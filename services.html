@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>下单服务 · BLXQ计划</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-page">
+
+  <!-- SIDEBAR (shared component) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-logo">
+        <div class="sidebar-logo-icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="url(#sg2)"/><text x="24" y="33" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="20" font-weight="900" fill="white">BL</text><defs><linearGradient id="sg2" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#EC4899"/></linearGradient></defs></svg>
+        </div>
+        <div class="sidebar-logo-text">
+          <span class="sidebar-brand">暴力校区</span>
+          <span class="sidebar-brand-en">BLXQ 计划</span>
+        </div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section">
+        <div class="nav-section-title">主要功能</div>
+        <a href="dashboard.html" class="nav-item" onclick="navigateTo(event,'dashboard.html')">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/></svg>
+          仪表板
+        </a>
+        <a href="services.html" class="nav-item active">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 2a1 1 0 011 1v1h8V3a1 1 0 112 0v1h1a2 2 0 012 2v10a2 2 0 01-2 2H3a2 2 0 01-2-2V6a2 2 0 012-2h1V3a1 1 0 011-1zm-1 9a1 1 0 100 2h10a1 1 0 100-2H4z"/></svg>
+          下单服务
+          <span class="nav-badge">NEW</span>
+        </a>
+        <a href="orders.html" class="nav-item" onclick="navigateTo(event,'orders.html')">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z"/></svg>
+          我的订单
+        </a>
+      </div>
+      <div class="nav-section">
+        <div class="nav-section-title">账户</div>
+        <a href="wallet.html" class="nav-item" onclick="navigateTo(event,'wallet.html')">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>
+          钱包充值
+        </a>
+        <a href="#" class="nav-item"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z"/></svg>账户设置</a>
+        <a href="index.html" class="nav-item"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm10.293 9.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L14.586 9H7a1 1 0 100 2h7.586l-1.293 1.293z"/></svg>退出登录</a>
+      </div>
+    </nav>
+    <div class="sidebar-footer">
+      <div class="user-profile">
+        <div class="user-avatar">小明</div>
+        <div class="user-info"><div class="user-name">xiaoMing</div><div class="user-role">专业会员</div></div>
+        <svg class="user-menu-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-content">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="topbar-btn" onclick="toggleSidebar()"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"/></svg></button>
+        <h1 class="page-title">下单服务</h1>
+      </div>
+      <div class="topbar-right">
+        <div class="balance-chip" onclick="window.location.href='wallet.html'">
+          <svg class="balance-icon" viewBox="0 0 20 20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/></svg>
+          <span class="balance-amount">¥ 1,240.00</span>
+        </div>
+        <button class="topbar-btn" style="position:relative;"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 00-6 6v3.586l-.707.707A1 1 0 004 14h12a1 1 0 00.707-1.707L16 11.586V8a6 6 0 00-6-6zM10 18a3 3 0 01-3-3h6a3 3 0 01-3 3z"/></svg><span class="notif-dot"></span></button>
+      </div>
+    </header>
+
+    <main class="page-content">
+
+      <!-- 平台选择 -->
+      <div class="page-section">
+        <div class="section-header">
+          <span class="section-title">选择平台</span>
+        </div>
+        <div class="platform-grid" id="platformGrid">
+          <div class="platform-card active" data-platform="instagram" onclick="selectPlatform(this,'instagram')">
+            <div class="platform-icon" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);">📸</div>
+            <div class="platform-name">Instagram</div>
+            <div class="platform-count">8 项服务</div>
+          </div>
+          <div class="platform-card" data-platform="youtube" onclick="selectPlatform(this,'youtube')">
+            <div class="platform-icon" style="background:#FF0000;">▶</div>
+            <div class="platform-name">YouTube</div>
+            <div class="platform-count">6 项服务</div>
+          </div>
+          <div class="platform-card" data-platform="tiktok" onclick="selectPlatform(this,'tiktok')">
+            <div class="platform-icon" style="background:linear-gradient(135deg,#000,#111);">♪</div>
+            <div class="platform-name">抖音</div>
+            <div class="platform-count">7 项服务</div>
+          </div>
+          <div class="platform-card" data-platform="weibo" onclick="selectPlatform(this,'weibo')">
+            <div class="platform-icon" style="background:rgba(255,140,0,0.2);color:#FF8C00;font-weight:900;font-size:16px;">微</div>
+            <div class="platform-name">微博</div>
+            <div class="platform-count">5 项服务</div>
+          </div>
+          <div class="platform-card" data-platform="xiaohongshu" onclick="selectPlatform(this,'xiaohongshu')">
+            <div class="platform-icon" style="background:rgba(255,69,0,0.15);">🌹</div>
+            <div class="platform-name">小红书</div>
+            <div class="platform-count">6 项服务</div>
+          </div>
+          <div class="platform-card" data-platform="bilibili" onclick="selectPlatform(this,'bilibili')">
+            <div class="platform-icon" style="background:rgba(0,161,214,0.15);color:#00A1D6;font-weight:900;font-size:18px;">B</div>
+            <div class="platform-name">Bilibili</div>
+            <div class="platform-count">5 项服务</div>
+          </div>
+          <div class="platform-card" data-platform="facebook" onclick="selectPlatform(this,'facebook')">
+            <div class="platform-icon" style="background:rgba(24,119,242,0.15);color:#1877F2;font-weight:900;font-size:18px;">f</div>
+            <div class="platform-name">Facebook</div>
+            <div class="platform-count">5 项服务</div>
+          </div>
+          <div class="platform-card" data-platform="twitter" onclick="selectPlatform(this,'twitter')">
+            <div class="platform-icon" style="background:rgba(29,161,242,0.15);color:#1DA1F2;font-weight:900;font-size:16px;">𝕏</div>
+            <div class="platform-name">X (Twitter)</div>
+            <div class="platform-count">4 项服务</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 下单表单 -->
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-header">
+            <span class="card-title">服务配置</span>
+            <span style="font-size:13px;color:var(--text-muted);" id="selectedPlatformLabel">Instagram</span>
+          </div>
+          <div class="service-select-area">
+
+            <!-- Step 1: 选择服务类型 -->
+            <div class="select-step">
+              <div class="step-label"><span class="step-num">1</span> 选择服务类型</div>
+              <select class="select-group" id="serviceType" onchange="updateServiceItems()">
+                <option value="">-- 请选择服务类型 --</option>
+                <option value="followers">粉丝增长</option>
+                <option value="likes">点赞数量</option>
+                <option value="views">观看/浏览量</option>
+                <option value="comments">评论互动</option>
+                <option value="saves">收藏/保存</option>
+                <option value="shares">分享转发</option>
+              </select>
+            </div>
+
+            <!-- Step 2: 选择服务项目 -->
+            <div class="select-step">
+              <div class="step-label"><span class="step-num">2</span> 选择服务项目</div>
+              <select class="select-group" id="serviceItem">
+                <option value="">-- 请先选择服务类型 --</option>
+              </select>
+            </div>
+
+            <!-- Step 3: 选择套餐 -->
+            <div class="select-step">
+              <div class="step-label"><span class="step-num">3</span> 选择数量套餐</div>
+              <div class="package-grid" id="packageGrid">
+                <div class="package-card" onclick="selectPackage(this, 100, 9.9)">
+                  <div class="package-amount">100</div>
+                  <div class="package-price">¥ 9.9</div>
+                  <div class="package-unit">约 ¥0.099 / 个</div>
+                </div>
+                <div class="package-card popular" onclick="selectPackage(this, 500, 39)">
+                  <div class="package-amount">500</div>
+                  <div class="package-price">¥ 39</div>
+                  <div class="package-unit">约 ¥0.078 / 个</div>
+                </div>
+                <div class="package-card" onclick="selectPackage(this, 1000, 69)">
+                  <div class="package-amount">1,000</div>
+                  <div class="package-price">¥ 69</div>
+                  <div class="package-unit">约 ¥0.069 / 个</div>
+                </div>
+                <div class="package-card" onclick="selectPackage(this, 2000, 119)">
+                  <div class="package-amount">2,000</div>
+                  <div class="package-price">¥ 119</div>
+                  <div class="package-unit">约 ¥0.060 / 个</div>
+                </div>
+                <div class="package-card" onclick="selectPackage(this, 5000, 259)">
+                  <div class="package-amount">5,000</div>
+                  <div class="package-price">¥ 259</div>
+                  <div class="package-unit">约 ¥0.052 / 个</div>
+                </div>
+                <div class="package-card" onclick="selectPackage(this, 10000, 459)">
+                  <div class="package-amount">10,000</div>
+                  <div class="package-price">¥ 459</div>
+                  <div class="package-unit">约 ¥0.046 / 个</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: 填写链接 -->
+            <div class="select-step">
+              <div class="step-label"><span class="step-num">4</span> 填写目标链接</div>
+              <div class="order-form">
+                <div class="input-wrap">
+                  <svg class="input-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z"/></svg>
+                  <input type="url" class="form-input" id="targetUrl" placeholder="https://www.instagram.com/yourprofile">
+                </div>
+                <div style="background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.2);border-radius:10px;padding:12px 14px;font-size:12px;color:#F59E0B;display:flex;gap:8px;align-items:flex-start;">
+                  <svg style="width:16px;height:16px;flex-shrink:0;margin-top:1px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z"/></svg>
+                  <span>全程只需提供公开链接，<strong>无需授权账号密码</strong>，您的账号安全由我们保障</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <!-- 订单摘要 -->
+          <div class="card">
+            <div class="card-header"><span class="card-title">订单摘要</span></div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:20px;">
+                <div style="display:flex;justify-content:space-between;font-size:13px;">
+                  <span style="color:var(--text-muted);">平台</span>
+                  <span id="summaryPlatform" style="color:var(--text-primary);font-weight:600;">Instagram</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;font-size:13px;">
+                  <span style="color:var(--text-muted);">服务</span>
+                  <span id="summaryService" style="color:var(--text-primary);">未选择</span>
+                </div>
+                <div style="display:flex;justify-content:space-between;font-size:13px;">
+                  <span style="color:var(--text-muted);">数量</span>
+                  <span id="summaryQty" style="color:var(--text-primary);">未选择</span>
+                </div>
+                <div style="height:1px;background:var(--border);"></div>
+                <div style="display:flex;justify-content:space-between;font-size:13px;">
+                  <span style="color:var(--text-muted);">账户余额</span>
+                  <span style="color:var(--green);font-weight:600;">¥ 1,240.00</span>
+                </div>
+              </div>
+              <div class="order-summary" style="margin-bottom:16px;">
+                <span class="summary-label">订单金额</span>
+                <span class="summary-price" id="summaryPrice">¥ 0.00</span>
+              </div>
+              <button class="btn-primary btn-full" onclick="submitOrder()">
+                <svg style="width:18px;height:18px;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+                确认下单
+              </button>
+            </div>
+          </div>
+
+          <!-- 服务特点 -->
+          <div class="card">
+            <div class="card-header"><span class="card-title">服务保障</span></div>
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div style="display:flex;gap:10px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;border-radius:7px;background:rgba(16,185,129,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                    <svg style="width:16px;height:16px;color:#10B981;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+                  </div>
+                  <div>
+                    <div style="font-size:13px;font-weight:600;color:var(--text-primary);margin-bottom:2px;">无需密码授权</div>
+                    <div style="font-size:12px;color:var(--text-muted);">只需提供公开链接，全程零风险</div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;border-radius:7px;background:rgba(124,58,237,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                    <svg style="width:16px;height:16px;color:#9F67F5;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z"/></svg>
+                  </div>
+                  <div>
+                    <div style="font-size:13px;font-weight:600;color:var(--text-primary);margin-bottom:2px;">24H 全自动处理</div>
+                    <div style="font-size:12px;color:var(--text-muted);">系统自动调度，实时追踪进度</div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;border-radius:7px;background:rgba(6,182,212,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                    <svg style="width:16px;height:16px;color:#06B6D4;" viewBox="0 0 20 20" fill="currentColor"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>
+                  </div>
+                  <div>
+                    <div style="font-size:13px;font-weight:600;color:var(--text-primary);margin-bottom:2px;">售后有保障</div>
+                    <div style="font-size:12px;color:var(--text-muted);">下单24小时内补单，无后顾之忧</div>
+                  </div>
+                </div>
+                <div style="display:flex;gap:10px;align-items:flex-start;">
+                  <div style="width:28px;height:28px;border-radius:7px;background:rgba(236,72,153,0.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                    <svg style="width:16px;height:16px;color:#EC4899;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z"/></svg>
+                  </div>
+                  <div>
+                    <div style="font-size:13px;font-weight:600;color:var(--text-primary);margin-bottom:2px;">自然节奏分发</div>
+                    <div style="font-size:12px;color:var(--text-muted);">模拟真实行为，算法动态适配</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- 成功弹窗 -->
+  <div id="successModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:999;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(4px);" onclick="closeModal()">
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-xl);padding:40px;text-align:center;max-width:380px;margin:16px;" onclick="e => e.stopPropagation()">
+      <div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--purple),var(--pink));display:flex;align-items:center;justify-content:center;margin:0 auto 20px;">
+        <svg style="width:32px;height:32px;color:#fff;" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>
+      </div>
+      <h3 style="font-size:20px;font-weight:900;color:var(--text-primary);margin-bottom:8px;">订单提交成功！</h3>
+      <p style="font-size:14px;color:var(--text-muted);margin-bottom:24px;">系统已接收您的订单并开始处理，可在「我的订单」中查看进度。</p>
+      <button class="btn-primary btn-full" onclick="window.location.href='orders.html'">查看订单进度</button>
+    </div>
+  </div>
+  <script id="successModalHidden" style="display:none;"></script>
+
+  <script src="assets/js/dashboard.js"></script>
+  <script src="assets/js/services.js"></script>
+</body>
+</html>
